@@ -42,3 +42,26 @@ def fit_2026(observed, base):
             if best is None or err < best[0]:
                 best = (err, tau, e12, sim)
     return best
+
+
+def simulate_stock(F, lost_path, Q, P0, bypass_max, bypass_tau, spare, release_path, S0, draw_frac,
+                   eps_d0, eps_d12, eps_s0, eps_s12, phi):
+    """v2: commercial inventories are a finite stock S (million barrels) that the market draws on.
+    Each month firms draw a fraction of the remaining shortfall from S (never more than S holds).
+    As S runs down, a scarcity premium exp(phi x (1 - S/S0)) appears: the storage-economics result that
+    prices become far more sensitive when buffers are thin (convenience yield)."""
+    S = S0
+    out = []
+    for m, lost in enumerate(lost_path):
+        t = m + 0.5
+        bypass = bypass_max * (1 - np.exp(-t / bypass_tau))
+        rel = release_path[m] if m < len(release_path) else 0.0          # mb/d from government stocks
+        gap = max(0.0, F * lost - bypass - spare - rel)
+        draw = min(draw_frac * gap, S / 30.4)                              # mb/d drawn from commercial stock
+        S -= draw * 30.4
+        net = gap - draw
+        w = 1 - np.exp(-t / 6.0)
+        eps = (eps_d0 + (eps_d12 - eps_d0) * w) + (eps_s0 + (eps_s12 - eps_s0) * w)
+        price = P0 * np.exp(net / Q / eps) * np.exp(phi * (1 - S / S0))
+        out.append(dict(month=m, gap=gap, release=rel, draw=draw, stock=S, net=net, price=price))
+    return out

@@ -506,19 +506,560 @@
    }
   }
  },
+ "hierarchy": {
+  "acceptance": 0.3143,
+  "chokepoints": [
+   "Hormuz",
+   "Bab el-Mandeb",
+   "Suez",
+   "Malacca",
+   "Singapore",
+   "Panama",
+   "Turkish Straits",
+   "Gibraltar",
+   "Dover",
+   "Danish Straits",
+   "Taiwan",
+   "Lombok/Sunda"
+  ],
+  "params": {
+   "a_onset": {
+    "median": -5.425817572779988,
+    "p05": -6.434781759632353,
+    "p95": -4.594155219949934,
+    "mean": -5.4575478310674805
+   },
+   "b_war_onset": {
+    "median": 2.2820020550014766,
+    "p05": 1.167159388833009,
+    "p95": 3.3918370862091414,
+    "mean": 2.2828236046027532
+   },
+   "g_persist": {
+    "median": 0.061776748265010825,
+    "p05": -0.8132933044761794,
+    "p95": 1.0120041000988607,
+    "mean": 0.06661684341131972
+   },
+   "d_war_persist": {
+    "median": 3.001413627551109,
+    "p05": 1.3198801388273427,
+    "p95": 5.200962950731612,
+    "mean": 3.1136477635486077
+   },
+   "log_sigma": {
+    "median": -0.03139248856159721,
+    "p05": -1.2439704118643642,
+    "p95": 0.7502608373011641,
+    "mean": -0.10876571328063453
+   }
+  },
+  "onset_no_war": {
+   "Hormuz": 0.00864255276075299,
+   "Bab el-Mandeb": 0.010182984415794195,
+   "Suez": 0.02024578202838493,
+   "Malacca": 0.003061201442448319,
+   "Singapore": 0.0037392526388940694,
+   "Panama": 0.007876013276478746,
+   "Turkish Straits": 0.0046408074475483545,
+   "Gibraltar": 0.004425929410100539,
+   "Dover": 0.004264350678537489,
+   "Danish Straits": 0.005166295109807898,
+   "Taiwan": 0.0039177774829787316,
+   "Lombok/Sunda": 0.00482831661088441
+  },
+  "onset_war": {
+   "Hormuz": 0.07383749584724697,
+   "Bab el-Mandeb": 0.08044554467776778,
+   "Suez": 0.16437779540915265,
+   "Malacca": 0.025650211718513154,
+   "Singapore": 0.036250423268808576,
+   "Panama": 0.0711249662834605,
+   "Turkish Straits": 0.04169551012738467,
+   "Gibraltar": 0.04483062674267816,
+   "Dover": 0.03978464055815224,
+   "Danish Straits": 0.04934806305619516,
+   "Taiwan": 0.03566265464210546,
+   "Lombok/Sunda": 0.04067718630068899
+  },
+  "p2027": {
+   "Hormuz": {
+    "median": 0.778961149899978,
+    "p05": 0.6265259769178135,
+    "p95": 0.8891130760230154,
+    "mean": 0.7716803110655029
+   },
+   "Suez/Red Sea": {
+    "median": 0.9559249298068249,
+    "p05": 0.8380316731392492,
+    "p95": 0.9937868208291274,
+    "mean": 0.9413831386786978
+   },
+   "Malacca": {
+    "median": 0.002227001163708429,
+    "p05": 0.00019708760318802308,
+    "p95": 0.008910384515271137,
+    "mean": 0.003061201442448319
+   }
+  }
+ },
+ "backtest_hierarchy": {
+  "brier": {
+   "p_hier": 0.01263244734301461,
+   "p_markov": 0.01705683642235454,
+   "p_clim": 0.02933463351566453
+  },
+  "skill_vs_climatology": 0.5693674735609378,
+  "skill_vs_markov": 0.2593909544410805,
+  "disrupted_years": [
+   {
+    "year": 1984,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.029629771856548717,
+    "p_markov": 0.02857142857142857,
+    "p_clim": 0.03282828282828283
+   },
+   {
+    "year": 1984,
+    "chokepoint": "Bab el-Mandeb",
+    "y": 1,
+    "p_hier": 0.013225731555040508,
+    "p_markov": 0.058823529411764705,
+    "p_clim": 0.03282828282828283
+   },
+   {
+    "year": 1985,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.8063612689971646,
+    "p_markov": 0.5,
+    "p_clim": 0.03676470588235294
+   },
+   {
+    "year": 1986,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.8739651500553764,
+    "p_markov": 0.6666666666666666,
+    "p_clim": 0.0380952380952381
+   },
+   {
+    "year": 1987,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.9124387132399446,
+    "p_markov": 0.75,
+    "p_clim": 0.03935185185185185
+   },
+   {
+    "year": 1988,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.8698428409823387,
+    "p_markov": 0.8,
+    "p_clim": 0.04054054054054054
+   },
+   {
+    "year": 2023,
+    "chokepoint": "Bab el-Mandeb",
+    "y": 1,
+    "p_hier": 0.04262650418043117,
+    "p_markov": 0.041666666666666664,
+    "p_clim": 0.02199074074074074
+   },
+   {
+    "year": 2023,
+    "chokepoint": "Suez",
+    "y": 1,
+    "p_hier": 0.10067114291353019,
+    "p_markov": 0.047619047619047616,
+    "p_clim": 0.02199074074074074
+   },
+   {
+    "year": 2023,
+    "chokepoint": "Panama",
+    "y": 1,
+    "p_hier": 0.0041865160116567705,
+    "p_markov": 0.013513513513513514,
+    "p_clim": 0.02199074074074074
+   },
+   {
+    "year": 2024,
+    "chokepoint": "Bab el-Mandeb",
+    "y": 1,
+    "p_hier": 0.9125118902978497,
+    "p_markov": 0.25,
+    "p_clim": 0.02511415525114155
+   },
+   {
+    "year": 2024,
+    "chokepoint": "Suez",
+    "y": 1,
+    "p_hier": 0.9125118902978497,
+    "p_markov": 0.7692307692307693,
+    "p_clim": 0.02511415525114155
+   },
+   {
+    "year": 2024,
+    "chokepoint": "Panama",
+    "y": 1,
+    "p_hier": 0.520723673380697,
+    "p_markov": 0.5,
+    "p_clim": 0.02511415525114155
+   },
+   {
+    "year": 2025,
+    "chokepoint": "Bab el-Mandeb",
+    "y": 1,
+    "p_hier": 0.9028046917144542,
+    "p_markov": 0.4,
+    "p_clim": 0.028153153153153154
+   },
+   {
+    "year": 2025,
+    "chokepoint": "Suez",
+    "y": 1,
+    "p_hier": 0.9028046917144542,
+    "p_markov": 0.7857142857142857,
+    "p_clim": 0.028153153153153154
+   },
+   {
+    "year": 2026,
+    "chokepoint": "Hormuz",
+    "y": 1,
+    "p_hier": 0.04524721155243101,
+    "p_markov": 0.027777777777777776,
+    "p_clim": 0.03
+   },
+   {
+    "year": 2026,
+    "chokepoint": "Bab el-Mandeb",
+    "y": 1,
+    "p_hier": 0.9080406548295769,
+    "p_markov": 0.5,
+    "p_clim": 0.03
+   },
+   {
+    "year": 2026,
+    "chokepoint": "Suez",
+    "y": 1,
+    "p_hier": 0.9080406548295769,
+    "p_markov": 0.8,
+    "p_clim": 0.03
+   }
+  ]
+ },
+ "outlook_v2": {
+  "Hormuz": {
+   "label": "Hormuz 2027",
+   "p_disruption": {
+    "median": 0.7786119380498189,
+    "p05": 0.627778264157898,
+    "p95": 0.888907282708638,
+    "mean": 0.7711987617206895
+   },
+   "expected_loss_pct": 0.24460011863856912,
+   "cvar95": 0.6782518058877559,
+   "expected_loss_usd_bn": 303.29802258732116,
+   "score": 92.8455748171813,
+   "band": "Very high"
+  },
+  "Suez/Red Sea": {
+   "label": "Suez/Red Sea 2027",
+   "p_disruption": {
+    "median": 0.9560545156988858,
+    "p05": 0.8362853607270381,
+    "p95": 0.9939236457096963,
+    "mean": 0.9414995585579087
+   },
+   "expected_loss_pct": 0.05049999025504716,
+   "cvar95": 0.0867302570540753,
+   "expected_loss_usd_bn": 62.60852472958839,
+   "score": 82.31444470181536,
+   "band": "Very high"
+  },
+  "Malacca": {
+   "label": "Malacca 2027",
+   "p_disruption": {
+    "median": 0.002170578370581519,
+    "p05": 0.00018694306240318284,
+    "p95": 0.008757760189799462,
+    "mean": 0.002995466414331438
+   },
+   "expected_loss_pct": 7.799115131894143e-05,
+   "cvar95": 0.0015362936023592469,
+   "expected_loss_usd_bn": 0.09671481242291018,
+   "score": 45.93789363060046,
+   "band": "Moderate"
+  }
+ },
+ "game_v2": {
+  "loo_rows": [
+   {
+    "episode": "Egypt, Suez 1956",
+    "actual": "close",
+    "predicted": "close",
+    "p_actual": 0.5523344491449179,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Egypt, Suez 1967",
+    "actual": "close",
+    "predicted": "close",
+    "p_actual": 0.6910491495233777,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Iran, Tanker War 1984-88",
+    "actual": "harass",
+    "predicted": "harass",
+    "p_actual": 0.6859467219544809,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Iraq, Tanker War 1984-88",
+    "actual": "harass",
+    "predicted": "harass",
+    "p_actual": 0.8364203162228914,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Iran, Gulf tankers 2019",
+    "actual": "harass",
+    "predicted": "none",
+    "p_actual": 0.1262632611434614,
+    "weights": [
+     0.5,
+     0.75,
+     1.5,
+     1.5
+    ]
+   },
+   {
+    "episode": "Iran, Hormuz 2026",
+    "actual": "close",
+    "predicted": "harass",
+    "p_actual": 0.2117554124228002,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Houthis, Red Sea 2023-24",
+    "actual": "harass",
+    "predicted": "harass",
+    "p_actual": 0.9309078864416516,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Houthis after 2025 US truce",
+    "actual": "none",
+    "predicted": "harass",
+    "p_actual": 0.12328778904638897,
+    "weights": [
+     0.75,
+     1.5,
+     0.75,
+     0.75
+    ]
+   },
+   {
+    "episode": "Pirates, Malacca 2000",
+    "actual": "harass",
+    "predicted": "harass",
+    "p_actual": 0.9883413777328902,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Pirates, Malacca 2008",
+    "actual": "none",
+    "predicted": "harass",
+    "p_actual": 0.4700336343068456,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.5
+    ]
+   },
+   {
+    "episode": "Pirates, Somalia 2009",
+    "actual": "harass",
+    "predicted": "harass",
+    "p_actual": 0.9997564446178236,
+    "weights": [
+     0.5,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "Robbers, Singapore St. 2025",
+    "actual": "harass",
+    "predicted": "none",
+    "p_actual": 0.37910044958835903,
+    "weights": [
+     0.5,
+     0.75,
+     0.75,
+     0.5
+    ]
+   },
+   {
+    "episode": "Robbers, Singapore St. 2026",
+    "actual": "none",
+    "predicted": "none",
+    "p_actual": 0.6956328257750428,
+    "weights": [
+     0.5,
+     0.75,
+     0.75,
+     1.0
+    ]
+   },
+   {
+    "episode": "Panama, 1989 US invasion",
+    "actual": "none",
+    "predicted": "harass",
+    "p_actual": 0.07109410325935075,
+    "weights": [
+     0.75,
+     0.75,
+     1.0,
+     1.0
+    ]
+   },
+   {
+    "episode": "China, Taiwan exercises 2022",
+    "actual": "none",
+    "predicted": "harass",
+    "p_actual": 0.17590104973524567,
+    "weights": [
+     0.5,
+     0.25,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "loo_accuracy": 0.5333333333333333,
+  "loo_logscore": -0.9191104842327286,
+  "random_logscore": -1.0986122886681098,
+  "weights_all": [
+   0.5,
+   0.75,
+   1.0,
+   1.0
+  ],
+  "forecast_2027": {
+   "Iran, Hormuz 2027 (war continues)": {
+    "none": 0.044,
+    "harass": 0.744,
+    "close": 0.212
+   },
+   "Iran, Hormuz 2027 (ceasefire)": {
+    "none": 0.391,
+    "harass": 0.588,
+    "close": 0.021
+   },
+   "Houthis, Red Sea 2027": {
+    "none": 0.068,
+    "harass": 0.931,
+    "close": 0.001
+   },
+   "Robbers, Singapore/Malacca 2027": {
+    "none": 0.707,
+    "harass": 0.293,
+    "close": 0.0
+   }
+  }
+ },
+ "joint_2027": {
+  "corr": [
+   [
+    1.0,
+    0.4604943071329919,
+    0.0
+   ],
+   [
+    0.4604943071329919,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "names": [
+   "Hormuz",
+   "Bab el-Mandeb",
+   "Malacca"
+  ],
+  "p_marginal": [
+   0.7716803110655029,
+   0.9413831386786978,
+   0.003061201442448319
+  ],
+  "p_at_least_one": 0.9674,
+  "p_all_three": 0.0023,
+  "p_hormuz_and_redsea": 0.74765,
+  "p_hormuz_and_redsea_if_independent": 0.726446833287397,
+  "expected_loss_pct": 0.2957037284601068,
+  "cvar95": 0.7328042097949399,
+  "cvar95_if_independent": 0.7322374687310873,
+  "score": 93.84842270367714,
+  "band": "Very high"
+ },
  "sobol": {
   "hormuz_2026": {
    "eps_d": [
-    0.35933345870442973,
-    0.39399093946874514
+    0.3847082411394602,
+    0.39345031153803045
    ],
    "eps_s": [
-    0.042653976180155116,
-    0.060067152724697384
+    0.044081990205238,
+    0.05855735448542463
    ],
    "eta": [
-    0.23211165747225068,
-    0.2589709532158336
+    0.257592817890457,
+    0.25119008654699665
    ],
    "c_day": [
     0.0,
@@ -529,24 +1070,24 @@
     0.0
    ],
    "F": [
-    0.0032283383436670574,
-    0.005330052760188803
+    0.005892418127416911,
+    0.005279016712626065
    ],
    "lost": [
-    0.2129707084828845,
-    0.22880358341822538
+    0.18638329742999452,
+    0.2339364935352216
    ],
    "bypass": [
-    0.04281348151789736,
-    0.03910874504299092
+    0.0250366739511776,
+    0.03613188347932486
    ],
    "spare": [
-    0.006743276641565264,
-    0.00975491073341705
+    -0.003681325125240464,
+    0.009244004931288146
    ],
    "stocks": [
-    3.570025393534106e-05,
-    0.004097997221728308
+    0.003503530908577407,
+    0.004040730584188932
    ],
    "V": [
     0.0,
@@ -565,62 +1106,62 @@
     0.0
    ],
    "premium": [
-    0.0010259407927486741,
-    0.00016146235156363364
+    0.00040031180788336506,
+    0.00016191350930417478
    ],
    "hull": [
-    0.0006498099541014936,
-    0.00044287481996897087
+    -0.0008954193832159927,
+    0.0004348383823192833
    ],
    "transits": [
-    3.171302547212967e-05,
-    0.0003533951752966668
+    0.00037109383250469535,
+    0.0003508274224847403
    ],
    "tfrise": [
-    0.0006436927683215525,
-    0.0009846088184228812
+    0.002525346481791102,
+    0.0010274429229606952
    ],
    "Vnon": [
-    -0.0005424601409278074,
-    0.002368503769965677
+    0.001667174186549851,
+    0.002398582739492225
    ],
    "va": [
-    -0.0005592894327849649,
-    0.006464216577816219
+    0.008886212119325616,
+    0.006245938225794018
    ],
    "gdp": [
-    -0.0007174072948670147,
-    0.00015507349595242543
+    0.0013492573518972195,
+    0.0001517710674058683
    ]
   },
   "redsea_2024": {
    "eps_d": [
-    0.032425087564790164,
-    0.046091734694091877
+    0.04978665003458246,
+    0.04807473194172053
    ],
    "eps_s": [
-    0.0037784462401481865,
-    0.007034342220388
+    0.005426043645898409,
+    0.007119177575621039
    ],
    "eta": [
-    0.022421986774892353,
-    0.030686528366953455
+    0.0005270197413407257,
+    0.030702966883477505
    ],
    "c_day": [
-    0.11393412423067444,
-    0.10196157417203608
+    0.10710360178915922,
+    0.10382846291601512
    ],
    "freight_share": [
-    0.30485314909383193,
-    0.32364791222029954
+    0.31706289328811604,
+    0.3207753911647718
    ],
    "F": [
-    0.002920876629457252,
-    0.0009350142110468125
+    0.0007869402804264597,
+    0.0009786198985030972
    ],
    "lost": [
-    0.12307202726094714,
-    0.13769764987501565
+    0.1269708280525923,
+    0.14985063719002184
    ],
    "bypass": [
     0.0,
@@ -635,36 +1176,36 @@
     0.0
    ],
    "V": [
-    0.04096464497135448,
-    0.05594977171710976
+    0.059892186644340165,
+    0.054971500321387076
    ],
    "divert": [
-    0.015581057611609814,
-    0.010087720669332476
+    0.007969927542126809,
+    0.00980902114795981
    ],
    "days": [
-    0.0029987397576424907,
-    0.003180452790119624
+    0.0017236091538202357,
+    0.003229876984184524
    ],
    "frise": [
-    0.27668564152500025,
-    0.2806037616175254
+    0.2130589191299344,
+    0.2752595591803403
    ],
    "premium": [
-    0.01976437121007149,
-    0.019538709341593945
+    0.012048430185299342,
+    0.019641922651075304
    ],
    "hull": [
-    0.005357417280369536,
-    0.0045380415891941575
+    0.003826008130754239,
+    0.004527571477957871
    ],
    "transits": [
-    0.003906740281031311,
-    0.0006816644075324299
+    0.0010699974239402998,
+    0.0006754705465938959
    ],
    "tfrise": [
-    0.005766664013272622,
-    0.002735421072072854
+    -0.005241706425950935,
+    0.0025768436251400583
    ],
    "Vnon": [
     0.0,
@@ -675,22 +1216,22 @@
     0.0
    ],
    "gdp": [
-    0.004432771622406631,
-    0.005454152235113176
+    0.016922102215380146,
+    0.005442733009042191
    ]
   },
   "hormuz_1987": {
    "eps_d": [
-    0.0024713634347862897,
-    0.0011291738197226507
+    0.0002467199924077599,
+    1.9067445920869795e-05
    ],
    "eps_s": [
-    -0.00023329480919034027,
-    8.932050618277306e-06
+    0.00012156098916110412,
+    8.599823760003245e-07
    ],
    "eta": [
-    -0.0006311454599310912,
-    8.244729649752959e-05
+    5.24737906003834e-05,
+    1.3018090054395281e-05
    ],
    "c_day": [
     0.0,
@@ -701,20 +1242,20 @@
     0.0
    ],
    "F": [
-    -0.002564167561833928,
-    0.0014258260060903355
+    0.0022239520439089745,
+    0.0006635691054388698
    ],
    "lost": [
-    -0.0016072593776403645,
-    0.0024324646342065636
+    -0.0011279283481399568,
+    0.00020132345978324042
    ],
    "bypass": [
-    -0.0008271887028901462,
-    0.0010875578713385105
+    0.0012769154955891164,
+    0.00022936597830485614
    ],
    "spare": [
-    -0.0005798067250495116,
-    0.002065224345778541
+    0.0020575440197175654,
+    0.0011443079812575466
    ],
    "stocks": [
     0.0,
@@ -737,20 +1278,20 @@
     0.0
    ],
    "premium": [
-    0.35173355361191544,
-    0.34150496816545656
+    0.29898847701682624,
+    0.34947040768876636
    ],
    "hull": [
-    0.4252041834405042,
-    0.46461900465906997
+    0.4491208991805907,
+    0.468498440279748
    ],
    "transits": [
-    0.14849242247872677,
-    0.20657612365319025
+    0.14539342334807281,
+    0.20494239303809902
    ],
    "tfrise": [
-    0.004290843396646299,
-    0.002766088835186859
+    -0.0006671254677621751,
+    0.002756293773371478
    ],
    "Vnon": [
     0.0,
@@ -761,34 +1302,34 @@
     0.0
    ],
    "gdp": [
-    0.00847305012424806,
-    0.005921655278444189
+    0.006747368951400044,
+    0.005771404143473213
    ]
   },
   "malacca_2005": {
    "trip_cost": [
-    0.7065152525162908,
-    0.8247722851955638
+    0.6990443496355387,
+    0.8148233291434802
    ],
    "transits": [
-    0.000567923268683655,
-    0.0021171329921488248
+    -0.0002740781362014282,
+    0.00215662520382684
    ],
    "applic": [
-    0.13115434487385216,
-    0.24133462056833008
+    0.1512775084875227,
+    0.24120325493341938
    ],
    "listed_share": [
-    0.03368288856263681,
-    0.0647180732119628
+    0.03185039821359358,
+    0.06284102340284833
    ],
    "theft": [
-    0.0005696719517367257,
-    0.00010793481717637492
+    8.773125570920974e-05,
+    0.00010540396293474349
    ],
    "gdp": [
-    -0.00014280213257062348,
-    0.0009569809855070493
+    0.000946045112053226,
+    0.0009272932574431919
    ]
   }
  },
@@ -974,37 +1515,77 @@
     "event": "Tanker War, mid-1987",
     "observed": 6.9,
     "physical_only": 0.0,
-    "predicted_loo": 1.7268274786553857
+    "predicted_loo": 5.294317415145107
    },
    {
     "event": "Gulf tanker attacks, June 2019",
     "observed": 2.2,
     "physical_only": 0.0,
-    "predicted_loo": 2.6196045848314395
+    "predicted_loo": 3.577163654521949
    },
    {
     "event": "Ever Given blockage, March 2021",
     "observed": 4.0,
     "physical_only": 0.0,
-    "predicted_loo": 0.5370473170236293
+    "predicted_loo": 9.317656890101468
    },
    {
     "event": "Red Sea attacks, January 2024",
     "observed": 6.0,
     "physical_only": 0.9164101349751362,
-    "predicted_loo": 2.9081827057759044
+    "predicted_loo": 8.143964231661846
    },
    {
     "event": "Hormuz closure, March 2026",
     "observed": 65.0,
     "physical_only": 53.85787992495309,
-    "predicted_loo": 80.15807912827734
+    "predicted_loo": 74.71079244832359
+   },
+   {
+    "event": "Iraq invades Kuwait, Aug 1990 (1 month)",
+    "observed": 60.0,
+    "physical_only": 21.06430155210643,
+    "predicted_loo": 29.08096631358036
+   },
+   {
+    "event": "Abqaiq-Khurais attack, Sep 2019 (1 day)",
+    "observed": 14.0,
+    "physical_only": 13.536585365853663,
+    "predicted_loo": 25.52029187553596
+   },
+   {
+    "event": "Houthi blockade of Saudi Red Sea oil, Jul 2026 (1 week)",
+    "observed": 12.0,
+    "physical_only": 2.6383677298311445,
+    "predicted_loo": 18.10676570144044
    }
   ],
-  "threat_coef": 0.6197293110212381,
-  "mae_loo": 5.4611252423307715,
-  "mae_physical_only": 5.865141988014355,
-  "r2_loo": 0.904539549969769
+  "threat_coef": 1.779920420628761,
+  "mae_loo": 8.587668884107472,
+  "mae_physical_only": 9.760806911535067,
+  "r2_loo": 0.729695652436485,
+  "model_selection": {
+   "physical only": {
+    "mae": 9.8,
+    "r2": 0.61
+   },
+   "physical + a x level (chosen)": {
+    "mae": 8.6,
+    "r2": 0.73
+   },
+   "physical + a x F/Q x level (v1)": {
+    "mae": 14.2,
+    "r2": 0.02
+   },
+   "b x physical + a x level": {
+    "mae": 14.0,
+    "r2": 0.2
+   },
+   "b x physical": {
+    "mae": 15.9,
+    "r2": -0.11
+   }
+  }
  },
  "backtest_route": {
   "rho": 1.2693625879364845,
@@ -1058,10 +1639,10 @@
     "insurance": 2,
     "diplomacy": 0
    },
-   "loss_no_extra": 0.22828276159701175,
-   "loss_even_split": 0.10781525012310919,
-   "loss_optimal": 0.08900440621519128,
-   "reduction_optimal": 0.610113327907295
+   "loss_no_extra": 0.24554045542691733,
+   "loss_even_split": 0.11522883989950054,
+   "loss_optimal": 0.095470339916317,
+   "reduction_optimal": 0.6111828507024465
   },
   "Suez/Red Sea": {
    "best_allocation": {
@@ -1072,10 +1653,10 @@
     "insurance": 2,
     "diplomacy": 4
    },
-   "loss_no_extra": 0.04350416849305424,
-   "loss_even_split": 0.023984258284836083,
-   "loss_optimal": 0.02216828516456737,
-   "reduction_optimal": 0.4904330795770364
+   "loss_no_extra": 0.050910634233875936,
+   "loss_even_split": 0.02810322811655701,
+   "loss_optimal": 0.025926429137942412,
+   "reduction_optimal": 0.49074629440206485
   },
   "Malacca": {
    "best_allocation": {
@@ -1086,10 +1667,10 @@
     "insurance": 0,
     "diplomacy": 0
    },
-   "loss_no_extra": 0.0003566845336447545,
-   "loss_even_split": 0.0003565973878565331,
-   "loss_optimal": 0.00035653144144409026,
-   "reduction_optimal": 0.0004292089682158551
+   "loss_no_extra": 0.00012439278701549455,
+   "loss_even_split": 0.00012430564122727325,
+   "loss_optimal": 0.00012423969481483043,
+   "reduction_optimal": 0.0012307160594854372
   }
  },
  "countries": {
@@ -1166,6 +1747,1033 @@
     "loss_tn": 0.012925938951200066,
     "pct_own_gdp": 0.03401562881894754
    }
+  }
+ },
+ "countries_v2": {
+  "hormuz_2026": {
+   "Singapore": {
+    "oil_bn": 8.8,
+    "lng_bn": 1.1,
+    "freight_bn": 0.0,
+    "total_bn": 10.0,
+    "pct_gdp": 1.73,
+    "supply_gap_mbd": 0.58,
+    "stock_cover_days": null,
+    "inflation_pp": 3.72,
+    "vulnerability": 71.1,
+    "confidence": "low"
+   },
+   "Pakistan": {
+    "oil_bn": 2.6,
+    "lng_bn": 1.8,
+    "freight_bn": 0.0,
+    "total_bn": 4.3,
+    "pct_gdp": 1.05,
+    "supply_gap_mbd": 0.21,
+    "stock_cover_days": 36,
+    "inflation_pp": 1.67,
+    "vulnerability": 63.6,
+    "confidence": "medium"
+   },
+   "Bangladesh": {
+    "oil_bn": 1.4,
+    "lng_bn": 1.2,
+    "freight_bn": 0.0,
+    "total_bn": 2.6,
+    "pct_gdp": 0.55,
+    "supply_gap_mbd": 0.14,
+    "stock_cover_days": 42,
+    "inflation_pp": 0.64,
+    "vulnerability": 62.3,
+    "confidence": "low"
+   },
+   "Egypt": {
+    "oil_bn": 1.7,
+    "lng_bn": 1.3,
+    "freight_bn": 0.0,
+    "total_bn": 3.0,
+    "pct_gdp": 0.85,
+    "supply_gap_mbd": 0.09,
+    "stock_cover_days": null,
+    "inflation_pp": 3.5,
+    "vulnerability": 56.4,
+    "confidence": "low"
+   },
+   "Thailand": {
+    "oil_bn": 6.1,
+    "lng_bn": 1.8,
+    "freight_bn": 0.0,
+    "total_bn": 7.9,
+    "pct_gdp": 1.4,
+    "supply_gap_mbd": 0.37,
+    "stock_cover_days": 145,
+    "inflation_pp": 3.54,
+    "vulnerability": 53.3,
+    "confidence": "medium"
+   },
+   "Qatar": {
+    "oil_bn": 17.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 17.4,
+    "pct_gdp": 7.85,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 40.0,
+    "confidence": "medium"
+   },
+   "Iran": {
+    "oil_bn": 16.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 16.0,
+    "pct_gdp": 4.51,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 40.0,
+    "confidence": "low"
+   },
+   "Kuwait": {
+    "oil_bn": 35.0,
+    "lng_bn": 1.4,
+    "freight_bn": 0.0,
+    "total_bn": 36.4,
+    "pct_gdp": 23.62,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 40.0,
+    "confidence": "medium"
+   },
+   "Iraq": {
+    "oil_bn": 41.7,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 41.7,
+    "pct_gdp": 15.67,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 40.0,
+    "confidence": "medium"
+   },
+   "Japan": {
+    "oil_bn": 19.7,
+    "lng_bn": 9.3,
+    "freight_bn": 0.0,
+    "total_bn": 29.0,
+    "pct_gdp": 0.68,
+    "supply_gap_mbd": 1.89,
+    "stock_cover_days": 307,
+    "inflation_pp": 1.18,
+    "vulnerability": 39.9,
+    "confidence": "medium"
+   },
+   "Taiwan": {
+    "oil_bn": 5.8,
+    "lng_bn": 4.3,
+    "freight_bn": 0.0,
+    "total_bn": 10.1,
+    "pct_gdp": 1.14,
+    "supply_gap_mbd": 0.4,
+    "stock_cover_days": 301,
+    "inflation_pp": 1.56,
+    "vulnerability": 39.1,
+    "confidence": "medium"
+   },
+   "South Korea": {
+    "oil_bn": 17.0,
+    "lng_bn": 7.2,
+    "freight_bn": 0.0,
+    "total_bn": 24.2,
+    "pct_gdp": 1.3,
+    "supply_gap_mbd": 1.28,
+    "stock_cover_days": 408,
+    "inflation_pp": 2.3,
+    "vulnerability": 37.7,
+    "confidence": "medium"
+   },
+   "India": {
+    "oil_bn": 33.3,
+    "lng_bn": 5.3,
+    "freight_bn": 0.0,
+    "total_bn": 38.6,
+    "pct_gdp": 0.93,
+    "supply_gap_mbd": 1.54,
+    "stock_cover_days": 235,
+    "inflation_pp": 2.08,
+    "vulnerability": 35.8,
+    "confidence": "medium"
+   },
+   "Indonesia": {
+    "oil_bn": 6.8,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 6.8,
+    "pct_gdp": 0.47,
+    "supply_gap_mbd": 0.19,
+    "stock_cover_days": 107,
+    "inflation_pp": 1.75,
+    "vulnerability": 35.0,
+    "confidence": "low"
+   },
+   "China": {
+    "oil_bn": 78.1,
+    "lng_bn": 11.8,
+    "freight_bn": 0.0,
+    "total_bn": 89.9,
+    "pct_gdp": 0.46,
+    "supply_gap_mbd": 3.88,
+    "stock_cover_days": 370,
+    "inflation_pp": 1.29,
+    "vulnerability": 19.7,
+    "confidence": "medium"
+   },
+   "Turkey": {
+    "oil_bn": 6.8,
+    "lng_bn": 1.5,
+    "freight_bn": 0.0,
+    "total_bn": 8.3,
+    "pct_gdp": 0.53,
+    "supply_gap_mbd": 0.11,
+    "stock_cover_days": 800,
+    "inflation_pp": 1.08,
+    "vulnerability": 11.6,
+    "confidence": "low"
+   },
+   "Italy": {
+    "oil_bn": 7.5,
+    "lng_bn": 2.7,
+    "freight_bn": 0.0,
+    "total_bn": 10.2,
+    "pct_gdp": 0.4,
+    "supply_gap_mbd": 0.17,
+    "stock_cover_days": 667,
+    "inflation_pp": 0.75,
+    "vulnerability": 11.3,
+    "confidence": "medium"
+   },
+   "France": {
+    "oil_bn": 9.5,
+    "lng_bn": 2.6,
+    "freight_bn": 0.0,
+    "total_bn": 12.1,
+    "pct_gdp": 0.36,
+    "supply_gap_mbd": 0.1,
+    "stock_cover_days": 1573,
+    "inflation_pp": 0.64,
+    "vulnerability": 7.8,
+    "confidence": "medium"
+   },
+   "Germany": {
+    "oil_bn": 13.2,
+    "lng_bn": 0.6,
+    "freight_bn": 0.0,
+    "total_bn": 13.8,
+    "pct_gdp": 0.28,
+    "supply_gap_mbd": 0.04,
+    "stock_cover_days": 5556,
+    "inflation_pp": 0.61,
+    "vulnerability": 4.6,
+    "confidence": "medium"
+   },
+   "United Kingdom": {
+    "oil_bn": 5.1,
+    "lng_bn": 1.5,
+    "freight_bn": 0.0,
+    "total_bn": 6.6,
+    "pct_gdp": 0.17,
+    "supply_gap_mbd": 0.02,
+    "stock_cover_days": 3911,
+    "inflation_pp": 0.54,
+    "vulnerability": 3.1,
+    "confidence": "low"
+   },
+   "United States": {
+    "oil_bn": -19.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -19.0,
+    "pct_gdp": -0.06,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Saudi Arabia": {
+    "oil_bn": -48.9,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -48.9,
+    "pct_gdp": -3.86,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "United Arab Emirates": {
+    "oil_bn": -27.2,
+    "lng_bn": 0.3,
+    "freight_bn": 0.0,
+    "total_bn": -26.9,
+    "pct_gdp": -4.72,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   }
+  },
+  "redsea_2024": {
+   "Egypt": {
+    "oil_bn": 0.1,
+    "lng_bn": 0.0,
+    "freight_bn": 0.2,
+    "total_bn": 0.3,
+    "pct_gdp": 0.09,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.13,
+    "vulnerability": 49.1,
+    "confidence": "low"
+   },
+   "Singapore": {
+    "oil_bn": 0.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.4,
+    "total_bn": 0.8,
+    "pct_gdp": 0.13,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.14,
+    "vulnerability": 32.4,
+    "confidence": "low"
+   },
+   "India": {
+    "oil_bn": 1.5,
+    "lng_bn": 0.0,
+    "freight_bn": 4.6,
+    "total_bn": 6.1,
+    "pct_gdp": 0.15,
+    "supply_gap_mbd": 0.05,
+    "stock_cover_days": 7048,
+    "inflation_pp": 0.08,
+    "vulnerability": 12.5,
+    "confidence": "medium"
+   },
+   "Italy": {
+    "oil_bn": 0.3,
+    "lng_bn": 0.0,
+    "freight_bn": 3.2,
+    "total_bn": 3.6,
+    "pct_gdp": 0.14,
+    "supply_gap_mbd": 0.01,
+    "stock_cover_days": 16667,
+    "inflation_pp": 0.03,
+    "vulnerability": 7.9,
+    "confidence": "medium"
+   },
+   "Turkey": {
+    "oil_bn": 0.3,
+    "lng_bn": 0.0,
+    "freight_bn": 1.0,
+    "total_bn": 1.3,
+    "pct_gdp": 0.08,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 30000,
+    "inflation_pp": 0.04,
+    "vulnerability": 4.1,
+    "confidence": "low"
+   },
+   "France": {
+    "oil_bn": 0.4,
+    "lng_bn": 0.0,
+    "freight_bn": 4.3,
+    "total_bn": 4.7,
+    "pct_gdp": 0.14,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 56190,
+    "inflation_pp": 0.02,
+    "vulnerability": 4.0,
+    "confidence": "medium"
+   },
+   "China": {
+    "oil_bn": 3.6,
+    "lng_bn": 0.0,
+    "freight_bn": 12.3,
+    "total_bn": 15.8,
+    "pct_gdp": 0.08,
+    "supply_gap_mbd": 0.03,
+    "stock_cover_days": 52083,
+    "inflation_pp": 0.05,
+    "vulnerability": 3.5,
+    "confidence": "medium"
+   },
+   "Germany": {
+    "oil_bn": 0.6,
+    "lng_bn": 0.0,
+    "freight_bn": 6.3,
+    "total_bn": 6.9,
+    "pct_gdp": 0.14,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 83333,
+    "inflation_pp": 0.02,
+    "vulnerability": 3.3,
+    "confidence": "medium"
+   },
+   "Thailand": {
+    "oil_bn": 0.3,
+    "lng_bn": 0.0,
+    "freight_bn": 0.4,
+    "total_bn": 0.6,
+    "pct_gdp": 0.11,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 100000,
+    "inflation_pp": 0.13,
+    "vulnerability": 2.1,
+    "confidence": "medium"
+   },
+   "South Korea": {
+    "oil_bn": 0.8,
+    "lng_bn": 0.0,
+    "freight_bn": 1.2,
+    "total_bn": 2.0,
+    "pct_gdp": 0.1,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 346667,
+    "inflation_pp": 0.09,
+    "vulnerability": 2.0,
+    "confidence": "medium"
+   },
+   "United Kingdom": {
+    "oil_bn": 0.2,
+    "lng_bn": 0.0,
+    "freight_bn": 2.5,
+    "total_bn": 2.7,
+    "pct_gdp": 0.07,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 97778,
+    "inflation_pp": 0.02,
+    "vulnerability": 1.8,
+    "confidence": "low"
+   },
+   "Indonesia": {
+    "oil_bn": 0.3,
+    "lng_bn": 0.0,
+    "freight_bn": 0.9,
+    "total_bn": 1.2,
+    "pct_gdp": 0.08,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 33333,
+    "inflation_pp": 0.07,
+    "vulnerability": 1.7,
+    "confidence": "low"
+   },
+   "Taiwan": {
+    "oil_bn": 0.3,
+    "lng_bn": 0.0,
+    "freight_bn": 0.6,
+    "total_bn": 0.8,
+    "pct_gdp": 0.09,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 466667,
+    "inflation_pp": 0.06,
+    "vulnerability": 1.5,
+    "confidence": "medium"
+   },
+   "Japan": {
+    "oil_bn": 0.9,
+    "lng_bn": 0.0,
+    "freight_bn": 2.7,
+    "total_bn": 3.6,
+    "pct_gdp": 0.08,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": 666667,
+    "inflation_pp": 0.04,
+    "vulnerability": 1.4,
+    "confidence": "medium"
+   },
+   "Pakistan": {
+    "oil_bn": 0.1,
+    "lng_bn": 0.0,
+    "freight_bn": 0.3,
+    "total_bn": 0.4,
+    "pct_gdp": 0.09,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.06,
+    "vulnerability": 1.2,
+    "confidence": "medium"
+   },
+   "Bangladesh": {
+    "oil_bn": 0.1,
+    "lng_bn": 0.0,
+    "freight_bn": 0.3,
+    "total_bn": 0.4,
+    "pct_gdp": 0.08,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.02,
+    "vulnerability": 1.0,
+    "confidence": "low"
+   },
+   "United States": {
+    "oil_bn": -0.9,
+    "lng_bn": 0.0,
+    "freight_bn": 19.4,
+    "total_bn": 18.5,
+    "pct_gdp": 0.06,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.8,
+    "confidence": "medium"
+   },
+   "Saudi Arabia": {
+    "oil_bn": -2.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.8,
+    "total_bn": -1.4,
+    "pct_gdp": -0.11,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "United Arab Emirates": {
+    "oil_bn": -1.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.4,
+    "total_bn": -0.9,
+    "pct_gdp": -0.15,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Qatar": {
+    "oil_bn": -0.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.1,
+    "total_bn": -0.2,
+    "pct_gdp": -0.1,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Iran": {
+    "oil_bn": -0.6,
+    "lng_bn": 0.0,
+    "freight_bn": 0.2,
+    "total_bn": -0.4,
+    "pct_gdp": -0.11,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "low"
+   },
+   "Kuwait": {
+    "oil_bn": -0.7,
+    "lng_bn": 0.0,
+    "freight_bn": 0.1,
+    "total_bn": -0.6,
+    "pct_gdp": -0.42,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Iraq": {
+    "oil_bn": -1.1,
+    "lng_bn": 0.0,
+    "freight_bn": 0.2,
+    "total_bn": -0.9,
+    "pct_gdp": -0.34,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   }
+  },
+  "malacca_closure_2027": {
+   "Singapore": {
+    "oil_bn": 1.3,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.3,
+    "pct_gdp": 0.22,
+    "supply_gap_mbd": 0.45,
+    "stock_cover_days": null,
+    "inflation_pp": 1.78,
+    "vulnerability": 53.9,
+    "confidence": "low"
+   },
+   "Thailand": {
+    "oil_bn": 0.9,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.9,
+    "pct_gdp": 0.16,
+    "supply_gap_mbd": 0.27,
+    "stock_cover_days": 200,
+    "inflation_pp": 1.69,
+    "vulnerability": 33.7,
+    "confidence": "medium"
+   },
+   "Indonesia": {
+    "oil_bn": 1.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.0,
+    "pct_gdp": 0.07,
+    "supply_gap_mbd": 0.15,
+    "stock_cover_days": 133,
+    "inflation_pp": 0.83,
+    "vulnerability": 28.9,
+    "confidence": "low"
+   },
+   "Japan": {
+    "oil_bn": 2.8,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 2.8,
+    "pct_gdp": 0.07,
+    "supply_gap_mbd": 1.16,
+    "stock_cover_days": 500,
+    "inflation_pp": 0.56,
+    "vulnerability": 24.9,
+    "confidence": "medium"
+   },
+   "South Korea": {
+    "oil_bn": 2.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 2.4,
+    "pct_gdp": 0.13,
+    "supply_gap_mbd": 0.88,
+    "stock_cover_days": 594,
+    "inflation_pp": 1.1,
+    "vulnerability": 22.8,
+    "confidence": "medium"
+   },
+   "China": {
+    "oil_bn": 11.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 11.2,
+    "pct_gdp": 0.06,
+    "supply_gap_mbd": 4.02,
+    "stock_cover_days": 357,
+    "inflation_pp": 0.62,
+    "vulnerability": 22.4,
+    "confidence": "medium"
+   },
+   "Taiwan": {
+    "oil_bn": 0.8,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.8,
+    "pct_gdp": 0.09,
+    "supply_gap_mbd": 0.28,
+    "stock_cover_days": 431,
+    "inflation_pp": 0.74,
+    "vulnerability": 20.8,
+    "confidence": "medium"
+   },
+   "India": {
+    "oil_bn": 4.8,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 4.8,
+    "pct_gdp": 0.12,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.99,
+    "vulnerability": 1.5,
+    "confidence": "medium"
+   },
+   "Pakistan": {
+    "oil_bn": 0.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.4,
+    "pct_gdp": 0.09,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.8,
+    "vulnerability": 1.2,
+    "confidence": "medium"
+   },
+   "Egypt": {
+    "oil_bn": 0.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.2,
+    "pct_gdp": 0.07,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 1.67,
+    "vulnerability": 0.9,
+    "confidence": "low"
+   },
+   "Turkey": {
+    "oil_bn": 1.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.0,
+    "pct_gdp": 0.06,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.51,
+    "vulnerability": 0.8,
+    "confidence": "low"
+   },
+   "Italy": {
+    "oil_bn": 1.1,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.1,
+    "pct_gdp": 0.04,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.36,
+    "vulnerability": 0.6,
+    "confidence": "medium"
+   },
+   "Bangladesh": {
+    "oil_bn": 0.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.2,
+    "pct_gdp": 0.04,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.31,
+    "vulnerability": 0.5,
+    "confidence": "low"
+   },
+   "Germany": {
+    "oil_bn": 1.9,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.9,
+    "pct_gdp": 0.04,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.29,
+    "vulnerability": 0.5,
+    "confidence": "medium"
+   },
+   "France": {
+    "oil_bn": 1.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 1.4,
+    "pct_gdp": 0.04,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.3,
+    "vulnerability": 0.5,
+    "confidence": "medium"
+   },
+   "United Kingdom": {
+    "oil_bn": 0.7,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": 0.7,
+    "pct_gdp": 0.02,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.26,
+    "vulnerability": 0.2,
+    "confidence": "low"
+   },
+   "United States": {
+    "oil_bn": -2.7,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -2.7,
+    "pct_gdp": -0.01,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Saudi Arabia": {
+    "oil_bn": -7.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -7.0,
+    "pct_gdp": -0.55,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "United Arab Emirates": {
+    "oil_bn": -3.9,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -3.9,
+    "pct_gdp": -0.69,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Qatar": {
+    "oil_bn": -1.2,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -1.2,
+    "pct_gdp": -0.53,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Iran": {
+    "oil_bn": -2.0,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -2.0,
+    "pct_gdp": -0.55,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "low"
+   },
+   "Kuwait": {
+    "oil_bn": -2.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -2.4,
+    "pct_gdp": -1.53,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   },
+   "Iraq": {
+    "oil_bn": -3.4,
+    "lng_bn": 0.0,
+    "freight_bn": 0.0,
+    "total_bn": -3.4,
+    "pct_gdp": -1.29,
+    "supply_gap_mbd": 0.0,
+    "stock_cover_days": null,
+    "inflation_pp": 0.0,
+    "vulnerability": 0.0,
+    "confidence": "medium"
+   }
+  }
+ },
+ "inflation": {
+  "rule": "IMF: +0.4 pp world inflation per sustained 10% oil price rise",
+  "hormuz_2026_world_pp": 1.2560332040851678,
+  "observed_2026": "IMF Oct 2026 WEO raised 2026 world inflation forecast (see sources)"
+ },
+ "oil_calibration_2026": {
+  "fit_price_only": {
+   "rmse_log": 0.1365660743918448,
+   "rmse_naive_flat": 0.13974857222692633,
+   "stock_draw_model": 1330,
+   "stock_draw_observed": 462,
+   "params": {
+    "bypass_tau": 0.5,
+    "eps_d12": 0.45,
+    "S0": 1000,
+    "draw_frac": 0.6,
+    "phi": 0.25
+   },
+   "path": [
+    {
+     "month": "Mar",
+     "observed": 103,
+     "model": 113.4,
+     "lost_share": 0.95,
+     "net_mbd": 4.96,
+     "stock_left": 774
+    },
+    {
+     "month": "Apr",
+     "observed": 117,
+     "model": 96.6,
+     "lost_share": 0.92,
+     "net_mbd": 3.87,
+     "stock_left": 597
+    },
+    {
+     "month": "May",
+     "observed": 107,
+     "model": 96.9,
+     "lost_share": 0.95,
+     "net_mbd": 3.97,
+     "stock_left": 416
+    },
+    {
+     "month": "Jun",
+     "observed": 85,
+     "model": 94.5,
+     "lost_share": 0.83,
+     "net_mbd": 3.0,
+     "stock_left": 280
+    },
+    {
+     "month": "Jul",
+     "observed": 84,
+     "model": 99.2,
+     "lost_share": 0.86,
+     "net_mbd": 3.65,
+     "stock_left": 113
+    },
+    {
+     "month": "Aug",
+     "observed": 91,
+     "model": 111.1,
+     "lost_share": 0.98,
+     "net_mbd": 7.23,
+     "stock_left": 0
+    },
+    {
+     "month": "Sep",
+     "observed": 114,
+     "model": 111.4,
+     "lost_share": 0.73,
+     "net_mbd": 7.91,
+     "stock_left": 0
+    },
+    {
+     "month": "Oct",
+     "observed": 124,
+     "model": 110.0,
+     "lost_share": 0.65,
+     "net_mbd": 7.88,
+     "stock_left": 0
+    }
+   ]
+  },
+  "fit_with_stock_target": {
+   "rmse_log": 0.1649224485025678,
+   "rmse_naive_flat": 0.13974857222692633,
+   "stock_draw_model": 730,
+   "stock_draw_observed": 462,
+   "params": {
+    "bypass_tau": 0.5,
+    "eps_d12": 0.8,
+    "S0": 400,
+    "draw_frac": 0.8,
+    "phi": 0.25
+   },
+   "path": [
+    {
+     "month": "Mar",
+     "observed": 103,
+     "model": 101.6,
+     "lost_share": 0.95,
+     "net_mbd": 2.48,
+     "stock_left": 98
+    },
+    {
+     "month": "Apr",
+     "observed": 117,
+     "model": 116.2,
+     "lost_share": 0.92,
+     "net_mbd": 6.44,
+     "stock_left": 0
+    },
+    {
+     "month": "May",
+     "observed": 107,
+     "model": 119.6,
+     "lost_share": 0.95,
+     "net_mbd": 9.93,
+     "stock_left": 0
+    },
+    {
+     "month": "Jun",
+     "observed": 85,
+     "model": 107.9,
+     "lost_share": 0.83,
+     "net_mbd": 7.49,
+     "stock_left": 0
+    },
+    {
+     "month": "Jul",
+     "observed": 84,
+     "model": 108.8,
+     "lost_share": 0.86,
+     "net_mbd": 9.13,
+     "stock_left": 0
+    },
+    {
+     "month": "Aug",
+     "observed": 91,
+     "model": 110.2,
+     "lost_share": 0.98,
+     "net_mbd": 10.95,
+     "stock_left": 0
+    },
+    {
+     "month": "Sep",
+     "observed": 114,
+     "model": 103.6,
+     "lost_share": 0.73,
+     "net_mbd": 7.91,
+     "stock_left": 0
+    },
+    {
+     "month": "Oct",
+     "observed": 124,
+     "model": 102.7,
+     "lost_share": 0.65,
+     "net_mbd": 7.88,
+     "stock_left": 0
+    }
+   ]
+  },
+  "holdout_jul_oct": {
+   "rmse_out": 0.252188614815317,
+   "rmse_naive_last": 0.24164386191065818,
+   "forecast": [
+    {
+     "month": "Jul",
+     "observed": 84,
+     "model": 91.7
+    },
+    {
+     "month": "Aug",
+     "observed": 91,
+     "model": 92.1
+    },
+    {
+     "month": "Sep",
+     "observed": 114,
+     "model": 84.6
+    },
+    {
+     "month": "Oct",
+     "observed": 124,
+     "model": 83.4
+    }
+   ]
   }
  }
 }
