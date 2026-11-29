@@ -85,9 +85,16 @@ def losses(s, closure=None):
     lost_trade = s["Vnon"] * s["lost"] * s["va"] * s["dur"]
     ships = s["lost_ships"] * s["hull"] * 1e6 / 1e12
     theft = s.get("theft", 0) * s.get("attacks_eff", 0) / 1e12
+    # 6. LNG: share of world LNG through the strait lost -> LNG price rise -> deadweight loss on LNG trade
+    lng = 0.0
+    if "lng_share" in s:
+        dPg = np.minimum(2.0, s["lng_share"] * s["lost"] / s["eps_g"])
+        lng = s["dw"] * s["lng_trade"] * dPg * s["dur"]
+    # 7. lives: seafarers killed a year x value of a statistical life (US$ million)
+    lives = s.get("deaths", 0) * s["vsl"] * 1e6 / 1e12
     out = dict(oil=oil, delay=delay / gdp * 100, freight=(freight + tfreight) / gdp * 100,
                insurance=insur / gdp * 100, lost_trade=lost_trade / gdp * 100,
-               ships_theft=(ships + theft) / gdp * 100)
+               ships_theft=(ships + theft) / gdp * 100, lng=lng / gdp * 100, lives=lives / gdp * 100)
     if closure is not None:   # Malacca closure scenario adds a rerouting loss
         cdelay = closure["V"] * closure["divert"] * closure["days"] * s["c_day"] * closure["dur"]
         cfreight = closure["V"] * s["freight_share"] * closure["frise"] * closure["dur"]
